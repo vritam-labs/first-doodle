@@ -16,10 +16,10 @@
 
 ## Guides
 
-- [How do I keep my toddler from leaving an app on iPad or iPhone?](https://nithinrgaddam.github.io/first-doodle/guides/toddler-stay-in-app.html): Use Guided Access, a free setting on every iPhone and iPad. It locks the screen to one app until you enter a passcode.
-- [What should I look for in a drawing app for a 2 year old?](https://nithinrgaddam.github.io/first-doodle/guides/choose-drawing-app-for-2-year-old.html): Look for big picture buttons, no ads, no reading, drawing that works with several fingers at once, and no purchases a child can tap.
-- [How do I save my toddler's iPad drawings?](https://nithinrgaddam.github.io/first-doodle/guides/save-toddler-drawings.html): In First Doodle, tap the green save button and the drawing goes to your photos. In an app with no save button, take a screenshot.
+- [How do I keep my toddler from leaving an app on iPad or iPhone?](https://vritam.com/first-doodle/guides/toddler-stay-in-app.html): Use Guided Access, a free setting on every iPhone and iPad. It locks the screen to one app until you enter a passcode.
+- [What should I look for in a drawing app for a 2 year old?](https://vritam.com/first-doodle/guides/choose-drawing-app-for-2-year-old.html): Look for big picture buttons, no ads, no reading, drawing that works with several fingers at once, and no purchases a child can tap.
+- [How do I save my toddler's iPad drawings?](https://vritam.com/first-doodle/guides/save-toddler-drawings.html): In First Doodle, tap the green save button and the drawing goes to your photos. In an app with no save button, take a screenshot.
 
 ## Policies
 
-- [Privacy policy](https://nithinrgaddam.github.io/first-doodle/privacy.html)
+- [Privacy policy](https://vritam.com/first-doodle/privacy.html)

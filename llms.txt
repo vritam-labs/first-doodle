@@ -1,0 +1,25 @@
+# First Doodle
+
+> A drawing app for iPhone and iPad made for children around 2 years old. $1.99 once, no ads, no in-app purchases, works offline.
+
+## Facts
+
+- What is First Doodle? First Doodle is a drawing app for iPhone and iPad made for children around 2 years old. A child picks a brush, picks a color and draws. Every button is a picture, so there is nothing to read.
+- What age is First Doodle for? It is designed for toddlers from about age 2. Older preschoolers can use it too, but it is kept very simple on purpose.
+- How much does First Doodle cost? $1.99 in the US, paid once. Prices in other countries are set by the App Store. There are no subscriptions and no in-app purchases.
+- Does First Doodle have ads? No. There are no ads, no accounts and no links that take a child out of the app.
+- Does it work without internet? Yes. First Doodle works on a plane, in the car or anywhere else without a connection.
+- Can I save my child's drawings? Yes. Tap the green save button and the drawing is added to your photos. The first time, a grown-up needs to allow it.
+- Can my toddler erase a drawing by accident? Yes. The red trash button clears the page with one tap and there is no undo, so save the drawings you want to keep.
+- Does First Doodle collect any data? No. It does not collect, store or share personal information from children or adults.
+- Which devices does it work on? iPhone and iPad with iOS 17 or iPadOS 17 or later.
+
+## Guides
+
+- [How do I keep my toddler from leaving an app on iPad or iPhone?](https://nithinrgaddam.github.io/first-doodle/guides/toddler-stay-in-app.html): Use Guided Access, a free setting on every iPhone and iPad. It locks the screen to one app until you enter a passcode.
+- [What should I look for in a drawing app for a 2 year old?](https://nithinrgaddam.github.io/first-doodle/guides/choose-drawing-app-for-2-year-old.html): Look for big picture buttons, no ads, no reading, drawing that works with several fingers at once, and no purchases a child can tap.
+- [How do I save my toddler's iPad drawings?](https://nithinrgaddam.github.io/first-doodle/guides/save-toddler-drawings.html): In First Doodle, tap the green save button and the drawing goes to your photos. In an app with no save button, take a screenshot.
+
+## Policies
+
+- [Privacy policy](https://nithinrgaddam.github.io/first-doodle/privacy.html)
